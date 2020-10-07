@@ -1,1 +1,1 @@
-Welcome to the FehBattleSimulator wiki!
+[スキル実装の追加方法](https://github.com/puarts/FehBattleSimulator/wiki/%E3%82%B9%E3%82%AD%E3%83%AB%E5%AE%9F%E8%A3%85%E3%81%AE%E8%BF%BD%E5%8A%A0%E6%96%B9%E6%B3%95)
